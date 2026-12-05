@@ -8,6 +8,17 @@ Step Check does not compute a clinical fall-risk score and does not diagnose. La
 
 There is no Redis, email delivery, checkout, file upload, or live model.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **Fall log.** Each fall has a date and one room word, such as hall. The word is a label so you can find the entry later.
+- **Fixed home list.** Rug secured, light working, and rail present. Each answer is yes or no. The list does not grow new clinical items.
+- **HOME_GAP.** The job names every no. Rug no and rail no become the words rug and rail. The filing sentence is stored with the list.
+- **gapEnabled.** Administrators can pause filing. Pending jobs wait and record that the flag is off. Turning it back on lets the same answers file.
+- **Calendar and CSV.** The month shows room words on the day. The CSV columns are date, room, rug, light, rail, named, and filing.
+- **Roles.** Admin, staff, and household user. Staff run jobs and read the desk. They cannot edit roles or delete users.
+
 ## Setup
 
 ```bash
